@@ -1,0 +1,97 @@
+<!-- ===========================================================================
+🎯 EVALUACIÓN PRÁCTICA: MAQUETADO HTML Y EMMET
+Nivel: Intermedio - Avanzado
+
+INSTRUCCIONES:
+- Realiza cada tarea descrita en los comentarios utilizando atajos y Emmet.
+- Evita el uso del ratón y la edición manual de etiqueta por etiqueta.
+============================================================================ -->
+
+<!-- ==========================================
+⚡ TAREA 1: Generación de Estructura Base HTML5 (10%)
+Objetivo: Generar una estructura básica de HTML5 limpia en un segundo.
+👉 TIP: Borra todo el archivo (o ve a una línea nueva), escribe "!" y presiona [ Tab ] o [ Enter ].
+========================================== -->
+
+
+<!-- ==========================================
+📦 TAREA 2: Emmet: Wrap with Abbreviation (50%)
+Objetivo:
+  Envolver las siguientes 4 líneas de texto que representan enlaces de un menú
+  dentro de una estructura de lista desordenada HTML de una sola vez.
+
+Pasos:
+  1. Selecciona las 4 líneas de texto de abajo (de "Inicio" a "Contacto").
+  2. Abre la Paleta de Comandos: [ Ctrl + Shift + P ] o [ ⇧ + ⌘ + P ].
+  3. Escribe: "Wrap with Abbreviation" (Envolver con abreviatura) y presiona Enter.
+  4. Ingresa la abreviatura de Emmet: ul>li.nav-item*>a
+  5. ¡Listo! Observa cómo cada línea se convierte en un enlace dentro de un elemento de lista.
+
+👉 NOTA: El asterisco (*) al final de "li.nav-item*" le indica a Emmet que distribuya las líneas seleccionadas entre los elementos.
+========================================== -->
+
+<!-- --- INICIO DE LA SELECCIÓN --- -->
+Inicio
+Servicios
+Acerca de
+Contacto
+<!-- --- FIN DE LA SELECCIÓN --- -->
+
+<!--
+💡 OBJETIVO FINAL ESPERADO (Con las etiquetas HTML generadas automáticamente):
+<ul>
+    <li class="nav-item"><a href="">Inicio</a></li>
+    <li class="nav-item"><a href="">Servicios</a></li>
+    <li class="nav-item"><a href="">Acerca de</a></li>
+    <li class="nav-item"><a href="">Contacto</a></li>
+</ul>
+-->
+
+
+<!-- ==========================================
+🛠️ TAREA 3: Auto Rename Tag y Edición Inteligente (40%)
+Objetivo:
+  Cambiar de golpe todas las etiquetas div de clase "caja-info" a elementos section.
+
+Pasos:
+  1. Utiliza la extensión "Auto Rename Tag" recomendada en el curso.
+  2. Haz clic en el nombre de la etiqueta de apertura <div class="caja-info"> y cámbialo a <section class="caja-info">.
+  3. ¡Verifica que la etiqueta de cierre correspondiente </div> también cambie automáticamente!
+  4. Repite o usa multi-cursor seleccionando todas las ocurrencias de "div" con [ Ctrl + D ] o [ Ctrl + Shift + L ] para agilizar.
+========================================== -->
+
+<!-- --- INICIO DE LA TAREA 3 --- -->
+
+<div class="caja-info">
+    <h3>Servidor Cloud 1</h3>
+    <p>Estado del sistema: ÓPTIMO</p>
+</div>
+
+<div class="caja-info">
+    <h3>Servidor Cloud 2</h3>
+    <p>Estado del sistema: DEGRADADO</p>
+</div>
+
+<div class="caja-info">
+    <h3>Servidor Cloud 3</h3>
+    <p>Estado del sistema: FUERA DE LÍNEA</p>
+</div>
+
+<!-- --- FIN DE LA TAREA 3 --- -->
+<!--
+💡 OBJETIVO FINAL ESPERADO:
+<section class="caja-info">
+    <h3>Servidor Cloud 1</h3>
+    <p>Estado del sistema: ÓPTIMO</p>
+</section>
+
+<section class="caja-info">
+    <h3>Servidor Cloud 2</h3>
+    <p>Estado del sistema: DEGRADADO</p>
+</section>
+
+<section class="caja-info">
+    <h3>Servidor Cloud 3</h3>
+    <p>Estado del sistema: FUERA DE LÍNEA</p>
+</section>
+-->

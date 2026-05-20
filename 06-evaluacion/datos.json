@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "data": {
+    "student": {
+      "id": "std-10029",
+      "fullName": "Carlos Pérez Maldonado",
+      "grade": "10-A",
+      "specialty": "Software Programming",
+      "skills": ["VS Code", "HTML5", "TypeScript", "Emmet"],
+      "performance": {
+        "completedTasks": 12,
+        "averageSecondsPerTask": 45.5,
+        "accuracyPercentage": 98.4
+      }
+    },
+    "evaluationDate": "2026-05-20T13:40:00Z",
+    "isApproved": true
+  }
+}
